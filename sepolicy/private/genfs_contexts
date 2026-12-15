@@ -1,0 +1,5 @@
+# PenguinOS: fan sysfs labels dropped with sysfs_fan type (sm8650 has no fan).
+
+# Trigger buttons
+genfscon proc /nubia_key/sar0/mode_operation    u:object_r:proc_touchkey:s0
+genfscon proc /nubia_key/sar1/mode_operation    u:object_r:proc_touchkey:s0
